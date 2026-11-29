@@ -1,6 +1,6 @@
 Gem::Specification.new do |s|
   s.name        = 'lemon'
-  s.version     = '0.9.3'
+  s.version     = '0.9.4'
   s.summary     = 'Pucker-strength Unit Testing'
   s.description = 'Lemon is a unit testing framework that tightly correlates ' \
                   'class to test case and method to test unit.'
@@ -18,7 +18,7 @@ Gem::Specification.new do |s|
   s.executables = ['lemons']
   s.require_paths = ['lib']
 
-  s.add_dependency 'rubytest', '>= 0.9'
+  s.add_dependency 'rubytest', '>= 0.10'
   s.add_dependency 'ae', '>= 1.8'
   s.add_dependency 'ansi', '>= 1.5'
 

@@ -1,8 +1,14 @@
 # RELEASE HISTORY
 
-## Unreleased
+## 0.9.4 / 2026-11-29
 
-* Route `lemons test` through Rubytest's bundled CLI and require Rubytest 0.9+.
+Bug fix release. `lemons test` works again.
+
+Changes:
+
+* Fix `lemons test`, which failed with "undefined method 'cli' for class
+  Test::Runner". It now runs Rubytest's own command line.
+* Require Rubytest 0.10 or later, which has the TAP formats built in.
 * Use the built-in TAP format in the README example.
 
 ## 0.9.3 / 2026-04-01
